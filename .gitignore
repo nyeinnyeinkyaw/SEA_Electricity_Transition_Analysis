@@ -1,0 +1,24 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Raw dataset
+data/raw/
+
+# Local database files
+*.db
+*.sqlite
+
+# Sensitive information
+.env
+
+# System files
+Thumbs.db
+.DS_Store
